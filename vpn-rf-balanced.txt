@@ -17,6 +17,7 @@
 7tv.app
 8chan.moe
 aave.com
+abb.com
 abc-studios.com
 abc.com
 abcnews.com
@@ -121,6 +122,7 @@ aidemos.meta.com
 aider.chat
 aidungeon.com
 airbrake.io
+aircanada.com
 airhorn.solutions
 airhornbot.com
 airtable.com
@@ -130,6 +132,7 @@ aitestkitchen.withgoogle.com
 aiv-cdn.net
 aiv-delivery.net
 aiva.ai
+akc.org
 akkadia.org
 alberta.ca
 albumoftheyear.org
@@ -312,6 +315,7 @@ bosch.com
 bosch.de
 boschaftermarket.com
 boschautoparts.com
+boschdiagnostics.com
 bradyid.com
 brave.com
 brawlstarsgame.com
@@ -402,9 +406,11 @@ cerebras.ai
 certifytheweb.com
 cesium.com
 cgtrader.com
+chainreactioncycles.com
 chaos.com
 character.ai
 characterai.io
+charge-test.com
 chat.com
 chat.openai.com
 chatbotclaude.com
@@ -535,6 +541,7 @@ cursor.com
 cursor.sh
 cursorapi.com
 cursorvm.com
+customer.io
 cvedetails.com
 cybersecurity-help.cz
 czx.to
@@ -598,6 +605,7 @@ deepsource.io
 deepwiki.com
 deepwiki.org
 deezer.com
+defense.gov
 dell.com
 dellcdn.com
 delltechnologies.com
@@ -906,9 +914,11 @@ euronews.com
 event.on24.com
 evike.com
 exafunction.com
+exchanger.bits.media
 exler.ru
 expresswifi.com
 ext-twitch.tv
+extra-awards.com
 extremetech.com
 f1.com
 faacebok.com
@@ -1237,6 +1247,7 @@ fireworks.ai
 fitbit-pa.googleapis.com
 fitbitvestibuleshim-pa.googleapis.com
 fitgirl-repacks.site
+fivetran.com
 flair.ai
 flashscore.com
 flaticon.com
@@ -1382,8 +1393,10 @@ gmv.com
 gnome-look.org
 go-disneyworldgo.com
 go.com
+gofund.me
 gofundme.com
 golosameriki.com
+gonift.com
 google.com
 google.dev
 googlevideo.com
@@ -1486,6 +1499,8 @@ hboportugal.com
 hboprod.com
 hbospain.com
 hbotvsales.com
+hc-ping.com
+hchk.io
 hd.zetfix.online
 hdkinoteatr.com
 hdrezka.fm
@@ -1521,6 +1536,7 @@ hotstar-cdn.net
 hotstar-labs.com
 hotstar.com
 hotstarext.com
+housebrand.com
 howtohackfacebook-account.com
 hpe.com
 hsfacebook.com
@@ -1581,6 +1597,7 @@ icd10data.com
 ideogram.ai
 idtech.services
 idx.google.com
+iedb.org
 ig.me
 igcdn.com
 igsonar.com
@@ -1811,6 +1828,7 @@ intercomassets.com
 intercomcdn.com
 internet.org
 intgram.com
+intuit.com
 intuitibits.com
 invideo.io
 invisionapp.com
@@ -1915,6 +1933,7 @@ last.fm
 launchdarkly.com
 launchpad.io
 ldoceonline.com
+legalshield.com
 lego.com
 leica-geosystems.com
 lenovo.com
@@ -1927,6 +1946,7 @@ lexica.art
 lf16-pkgcdn.pitaya-clientai.com
 lf19-pkgcdn.pitaya-clientai.com
 lh3.googleusercontent.com
+lib.rs
 lib.rus.ec
 libgen.rs
 licdn.cn
@@ -1987,6 +2007,7 @@ lseg.com
 ltx.studio
 lucasfilm.com
 lumalabs.ai
+lyst.com
 m365.cloud.microsoft
 m3u.in
 macpaw.com
@@ -2059,6 +2080,7 @@ meet.jit.si
 meet.turns.goog
 meetings.clients6.google.com
 meetings.googleapis.com
+meetup.com
 mega.io
 mega.nz
 megapeer.ru
@@ -2091,6 +2113,7 @@ militarnyi.com
 minimax.io
 minimaxi.com
 mint.com
+mintmobile.com
 miro.com
 miromind.ai
 mistral.ai
@@ -2174,6 +2197,7 @@ ndi.tv
 nebius.com
 neo4j.com
 neon.tech
+netacad.com
 netapp.com
 netflix.ca
 netflix.com
@@ -2212,6 +2236,7 @@ nflxso.net
 nflxvideo.net
 ngeo.com
 ngrok.com
+ni.com
 nic.ua
 nightcafe.studio
 nih.gov
@@ -2283,6 +2308,7 @@ oculusforbusiness.com
 oculusrift.com
 oculusvr.com
 ollama.com
+omnetpp.org
 omnissa.com
 omniture.com
 omtrdc.net
@@ -2308,6 +2334,7 @@ openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaifoundation.org
 openaimerge.com
 openart.ai
 openclaw.ai
@@ -2376,6 +2403,7 @@ perplexity.ai
 perplexity.com
 peter-tanner.com
 pexels.com
+philiascans.org
 philscomputerlab.com
 phind.com
 phishtank.com
@@ -2437,6 +2465,7 @@ pplx.ai
 predibase.com
 premierleague.com
 prh.com
+primark.com
 prime-video.com
 primevideo.cc
 primevideo.com
@@ -2516,6 +2545,7 @@ redditstatic.com
 redditstatus.com
 redis.com
 redis.io
+redislabs.com
 redkix.com
 redtube.com
 refactoring.guru
@@ -2631,6 +2661,8 @@ sfdcopens.com
 sgpstatp.com
 sgsnssdk.com
 shanghaidisneyresort.com
+sharefile.com
+sharefile.io
 shazam.com
 shengshu-ai.com
 shikimori.io
@@ -2655,10 +2687,12 @@ signal.me
 signal.org
 signal.tube
 signalusers.org
+sigsauer.com
 sillytavern.app
 simplex.chat
 singlekey-id.com
 site.com
+siteground.com
 sketch.com
 sketchup.com
 skladchik.com
@@ -2684,6 +2718,8 @@ smartbear.com
 smartdeploy.com
 smithery.ai
 snapchat.com
+snapgametech.com
+snapgene.com
 snapmagic.com
 sndcdn.com
 snort.org
@@ -2693,6 +2729,7 @@ sobesednik.ru
 socradar.io
 solarwinds.com
 solidstatelogic.com
+sonara.ai
 sonarcloud.io
 sonarqube.org
 sonatype.com
@@ -2765,6 +2802,7 @@ stitch.withgoogle.com
 stockx.com
 store.supercell.com
 strava.com
+streamable.com
 streamingdisney.net
 studio.firebase.google.com
 studychat.app
@@ -2793,8 +2831,10 @@ synopsys.com
 synthesia.io
 syntx.ai
 sysdig.com
+syslog-ng.com
 systemtek.co.uk
 t.co
+tabbit.ai
 tableau.com
 tabnine.com
 tailscale.com
@@ -2916,6 +2956,7 @@ tracker.opentrackr.org
 trae.ai
 trailblazer.me
 trailhead.com
+transferwise.com
 travis-ci.com
 trello.com
 trellocdn.com
@@ -2973,6 +3014,7 @@ ubi.com
 ubnt.com
 udio.com
 ufile.io
+uizard.io
 ultimaker.com
 ultraedit.com
 ultralytics.com
@@ -3008,6 +3050,7 @@ veeam.com
 veed.io
 velocidrone.com
 venice.ai
+verificationacademy.com
 veritas.com
 verstka.media
 viber.co
@@ -3151,6 +3194,7 @@ wwwhuluplus.com
 wwwinstagram.com
 wwwmfacebook.com
 wyvern.chat
+x-minus.pro
 x.ai
 x.com
 xbox.com
